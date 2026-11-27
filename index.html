@@ -423,6 +423,50 @@
     }
     #copy-btn:hover { background: var(--accent); color: var(--surface); }
 
+    /* GIF PANELS */
+    .gif-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .gif-card {
+      margin: 0;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .gif-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      background: #141414;
+    }
+
+    .gif-card figcaption {
+      padding: 0.75rem 1rem 0.9rem;
+      font-size: 0.82rem;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+
+    .gif-card figcaption strong {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+      margin-bottom: 0.15rem;
+    }
+
+    @media (max-width: 620px) {
+      .gif-grid { grid-template-columns: 1fr; }
+    }
+
     /* PROJECT FEATURE */
     .proj-feature {
       background: var(--surface);
@@ -572,7 +616,7 @@
             <h3 class="proj-feature-title">Vibration Damper Optimization for Cantilever Traffic Poles</h3>
             <span class="proj-year" style="display:inline-block;margin-top:0.3rem;">2025 · Structural Dynamics · FEM · Computer Vision</span>
           </div>
-          <span class="tag" style="white-space:nowrap;align-self:flex-start;opacity:0.6;">Under Review</span>
+          <span class="tag link" style="white-space:nowrap;align-self:flex-start;">Accepted · Journal of Computing in Civil Engineering</span>
         </div>
         <p class="proj-feature-desc">
           This project investigated the dynamic vibration behavior of cantilever traffic and light poles subjected to free vibration. Experimental testing and finite element analysis were conducted to evaluate the effectiveness of vibration-mitigating dampers across different mass and stiffness combinations. Computer vision tracking was used to capture pole tip oscillations, and calibrated FE models enabled extensive parametric studies on damper performance. The study identified optimized damper configurations that significantly reduced vibration amplitudes for different pole types.
@@ -586,6 +630,37 @@
         <p style="font-size:0.78rem;color:var(--muted);margin-top:0.6rem;font-style:italic;">
           From top-left: lab test setup · damper assembly · damped free vibration response · undamped response comparison
         </p>
+      </div>
+
+      <!-- PROJECT 3 -->
+      <div class="proj-feature" style="margin-top:1.5rem;">
+        <div class="proj-feature-header">
+          <div>
+            <h3 class="proj-feature-title">Semantic 3D Point Cloud: A Scan-to-Model Pipeline</h3>
+            <span class="proj-year" style="display:inline-block;margin-top:0.3rem;">2026 · Point Cloud · Semantic Segmentation · Digital Twin</span>
+          </div>
+        </div>
+        <p class="proj-feature-desc">
+          An automated pipeline that turns ordinary site video into a semantic 3D point cloud. Frames are reconstructed into 3D, segmented in 2D, and the labels are carried back onto the point cloud to separate site objects from terrain, supporting downstream terrain modeling and path planning.
+        </p>
+        <div class="gif-grid">
+          <figure class="gif-card">
+            <img src="research_capture.gif" alt="Site video capture with a helmet-mounted camera" loading="lazy" />
+            <figcaption><strong>1 · Capture</strong>Site video is recorded by walking the site with a helmet-mounted camera.</figcaption>
+          </figure>
+          <figure class="gif-card">
+            <img src="research_segmentation.gif" alt="2D segmentation and reprojection" loading="lazy" />
+            <figcaption><strong>2 · 2D segmentation</strong>Each frame is segmented, and the 3D model is reprojected into the same view to align labels with the image.</figcaption>
+          </figure>
+          <figure class="gif-card">
+            <img src="research_semantic.gif" alt="Semantic labeling of the 3D point cloud" loading="lazy" />
+            <figcaption><strong>3 · Semantic point cloud</strong>The labels are transferred to the reconstructed point cloud, separating objects from ground and vegetation.</figcaption>
+          </figure>
+          <figure class="gif-card">
+            <img src="research_planning.gif" alt="Terrain grid and planned path" loading="lazy" />
+            <figcaption><strong>4 · Terrain &amp; path planning</strong>A grid terrain model is derived from the point cloud, and a path is planned over it.</figcaption>
+          </figure>
+        </div>
       </div>
     </div>
   </section>
