@@ -447,6 +447,12 @@
       background: #141414;
     }
 
+    .gif-grid-light .gif-card img {
+      aspect-ratio: 4 / 3;
+      object-fit: contain;
+      background: #ffffff;
+    }
+
     .gif-card figcaption {
       padding: 0.75rem 1rem 0.9rem;
       font-size: 0.82rem;
@@ -659,6 +665,37 @@
           <figure class="gif-card">
             <img src="proj3_planning.gif" alt="Terrain grid and planned path" loading="lazy" />
             <figcaption><strong>4 · Terrain &amp; path planning</strong>A grid terrain model is derived from the point cloud, and a path is planned over it.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- PROJECT 4 -->
+      <div class="proj-feature" style="margin-top:1.5rem;">
+        <div class="proj-feature-header">
+          <div>
+            <h3 class="proj-feature-title">4D Scan-to-Model Framework for Structural Response and Damage Quantification</h3>
+            <span class="proj-year" style="display:inline-block;margin-top:0.3rem;">2026 · 4D Digital Twin · Photogrammetry · Structural Testing</span>
+          </div>
+        </div>
+        <p class="proj-feature-desc">
+          A time-resolved (4D) scan-to-model framework that turns synchronized video from multiple consumer-grade cameras into a sequence of scaled, co-registered 3D models of a specimen during testing. No pre-calibrated stereo rig or speckle pattern is needed. It was demonstrated on a large-scale cross-laminated timber hold-down connection test. The reconstruction noise floor was about 0.5 mm per axis, model-derived displacements agreed with LVDTs to within 3 mm, and a surface crack was tracked over time as an estimated crack volume.
+        </p>
+        <div class="gif-grid gif-grid-light">
+          <figure class="gif-card">
+            <img src="proj4_input.gif" alt="Multi-camera views turning into a 3D model" loading="lazy" />
+            <figcaption><strong>1 · Multi-camera video</strong>Ten unstructured consumer cameras record the test and are aligned in time by a shared acoustic cue. Each synchronized frame set becomes one 3D model.</figcaption>
+          </figure>
+          <figure class="gif-card">
+            <img src="proj4_model.gif" alt="Reconstructed 3D model of the connection" loading="lazy" />
+            <figcaption><strong>2 · Reconstructed 3D model</strong>Structure-from-motion and fiducial control points give a scaled 3D model that can be viewed from any angle.</figcaption>
+          </figure>
+          <figure class="gif-card">
+            <img src="proj4_sequence.gif" alt="Time-resolved sequence of 3D models during loading" loading="lazy" />
+            <figcaption><strong>3 · Time-resolved sequence</strong>One model per time step forms a 4D record of the specimen as the load cycles, ready for measurement after the test.</figcaption>
+          </figure>
+          <figure class="gif-card">
+            <img src="proj4_crack.gif" alt="Close-up of crack opening in the 3D model" loading="lazy" />
+            <figcaption><strong>4 · Damage close-up</strong>Because the full geometry is stored, deformation and the opening crack can be measured retrospectively from the models.</figcaption>
           </figure>
         </div>
       </div>
